@@ -1,0 +1,12 @@
+[client]
+showSidebarNavigation = true
+
+[server]
+headless = true
+port = 8501
+
+[theme]
+base = "light"
+
+[server]
+maxUploadSize = 200
